@@ -19,7 +19,7 @@
  *
  * Until configured, form data is sent via WhatsApp fallback.
  * ─────────────────────────────────────────────────────────── */
-const SHEET_URL = 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE';
+const SHEET_URL = 'https://docs.google.com/spreadsheets/d/1OaqzRfGf-k6RB1qg580GruJgmVvqKHS6t8y5tCuqExA/edit?gid=0#gid=0';
 // Example: 'https://script.google.com/macros/s/AKfycby.../exec'
 
 const COMPANY_PHONE = '919879540202';
